@@ -26,6 +26,7 @@ function WeatherCard() {
       <div className="bg-white shadow-lg rounded-2xl p-6 w-80 text-center">
         <h2 className="text-2xl font-bold mb-2">{weather.name}</h2>
         <p className="text-gray-500 mb-4">{weather.weather[0].description}</p>
+        <p className="text-2xl font-bold">rglsdpfvsegok </p>
         <div className="text-6xl font-bold mb-4">
           {Math.round(weather.main.temp)}°C
         </div>
