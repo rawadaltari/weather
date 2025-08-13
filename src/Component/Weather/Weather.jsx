@@ -21,7 +21,8 @@ export default function Weather() {
     <div className="flex justify-center items-center bg-gray-100  rounded-2xl min-h-screen">
       <div className="mb-4 text-2xl p-6 text-center bg-gray-300">
         <h2>{weather.name}</h2>
-        <p>{weather.weather[0].description} </p>
+        <p className="text-2xl font-bold">{weather.weather[0].description} </p>
+        <p className="text-2xl font-bold">rglsdpfvsegok </p>
 
         <div className="text-3xl text-black mb-2 p-3 text-center">{Math.round(weather.main.temp)}°C</div>
         <div className="flex justify-around text-2xl ">
